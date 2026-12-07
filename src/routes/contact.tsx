@@ -40,6 +40,23 @@ function Contact() {
           <ContactCard icon={Phone} label="Τηλέφωνο" value="6983528105" href="tel:+306983528105" />
           <ContactCard icon={Mail} label="Email" value="info@my-surgeon.gr" href="mailto:info@my-surgeon.gr" />
         </div>
+        <div className="mt-6">
+          <h2 className="text-center text-xs uppercase tracking-[0.3em] text-muted-foreground">Ακολουθήστε μας</h2>
+          <div className="mx-auto mt-5 grid max-w-2xl gap-6 sm:grid-cols-2">
+            {socials.map((s) => (
+              <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
+                className="group flex items-center gap-4 rounded-lg border border-border bg-card p-6 shadow-soft transition-colors hover:border-secondary">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-muted">
+                  <s.icon className="h-5 w-5 text-secondary" />
+                </span>
+                <span className="flex flex-col leading-tight">
+                  <span className="text-[11px] uppercase tracking-widest text-muted-foreground">{s.label}</span>
+                  <span className="font-semibold text-olive-deep">{s.handle}</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
         <div className="mt-6 rounded-lg border border-border bg-card p-8 text-center shadow-soft">
           <MapPin className="mx-auto h-7 w-7 text-secondary" />
           <p className="mt-3 text-xs uppercase tracking-widest text-muted-foreground">ΙΑΤΡΕΙΟ</p>
@@ -54,23 +71,6 @@ function Contact() {
               referrerPolicy="strict-origin-when-cross-origin"
             />
           </div>
-        </div>
-      </section>
-      <section className="mx-auto max-w-4xl px-6 pb-20">
-        <h2 className="text-center text-xs uppercase tracking-[0.3em] text-muted-foreground">Ακολουθήστε μας</h2>
-        <div className="mt-5 grid gap-6 sm:grid-cols-2">
-          {socials.map((s) => (
-            <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
-              className="group flex items-center gap-4 rounded-lg border border-border bg-card p-6 shadow-soft transition-colors hover:border-secondary">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-muted">
-                <s.icon className="h-5 w-5 text-secondary" />
-              </span>
-              <span className="flex flex-col leading-tight">
-                <span className="text-[11px] uppercase tracking-widest text-muted-foreground">{s.label}</span>
-                <span className="font-semibold text-olive-deep">{s.handle}</span>
-              </span>
-            </a>
-          ))}
         </div>
       </section>
     </SiteLayout>
