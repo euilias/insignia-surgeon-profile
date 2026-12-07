@@ -36,7 +36,8 @@ function Contact() {
     <SiteLayout>
       <PageHeader eyebrow="Επικοινωνία" title="Κλείστε ραντεβού" intro={"Καλέστε μας ή στείλτε email για να κλείσετε το ραντεβού σας.\u00a0\nΤα επείγοντα περιστατικά εξετάζονται το συντομότερο δυνατό."} />
       <section className="mx-auto max-w-4xl px-6 py-20">
-        <div className="mx-auto grid max-w-2xl gap-6 sm:grid-cols-2">
+        <h2 className="text-center font-display text-2xl text-olive-deep">Στοιχεία Επικοινωνίας</h2>
+        <div className="mx-auto mt-6 grid max-w-2xl gap-6 sm:grid-cols-2">
           <ContactCard icon={Phone} label="Τηλέφωνο" value="6983528105" href="tel:+306983528105" />
           <ContactCard icon={Mail} label="Email" value="info@my-surgeon.gr" href="mailto:info@my-surgeon.gr" />
         </div>
@@ -61,7 +62,8 @@ function Contact() {
           <MapPin className="mx-auto h-7 w-7 text-secondary" />
           <p className="mt-3 text-xs uppercase tracking-widest text-muted-foreground">ΙΑΤΡΕΙΟ</p>
           <p className="mt-1 whitespace-pre-line font-semibold text-olive-deep">{clinicAddress}</p>
-          <div className="mt-6 overflow-hidden rounded-md border border-border">
+          <h2 className="mt-8 text-center font-display text-2xl text-olive-deep">Που θα μας βρείτε</h2>
+          <div className="mt-4 overflow-hidden rounded-md border border-border">
             <iframe
               title="Χάρτης — ΙΑΤΡΕΙΟ, Λεωφ. Κηφισίας 312Α, Χαλάνδρι"
               src={MAP_URL}
