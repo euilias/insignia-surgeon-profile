@@ -57,7 +57,6 @@ function Contact() {
             ))}
           </div>
         </div>
-        <h2 className="mt-12 text-center text-xs uppercase tracking-[0.3em] text-muted-foreground">ΒΡΕΙΤΕ ΜΑΣ</h2>
         <div className="mt-6 rounded-lg border border-border bg-card p-8 text-center shadow-soft">
           <MapPin className="mx-auto h-7 w-7 text-secondary" />
           <p className="mt-3 text-xs uppercase tracking-widest text-muted-foreground">ΙΑΤΡΕΙΟ</p>
